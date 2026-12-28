@@ -50,7 +50,7 @@
         }
         </style>
         <title>2026年のアイテム相場・露店検索 | 赤石の民衆</title>
-        <meta name="description" content="RED STONEの2026年の相場を品名から検索。蠍王の指輪、ミニペットポーチ、電鱗のリングの出品価格中央値、露店明細と月別の売り・買い叫びを掲載。">
+        <meta name="description" content="RED STONEの2026年の相場を3サーバーで比較。完全封印解放道具箱や炎の石などの価格、日別の露店概要、販売明細、月別の売買叫びを品名で検索できます。">
         <link rel="stylesheet" href="archive-20261228/viewer.css">
     <style>
 .mdl-layout__drawer-button .material-icons,#more-button .material-icons{display:inline-block;font-size:0;width:24px;height:24px;vertical-align:middle;position:relative}
@@ -104,7 +104,8 @@
             title="RSS"
             href="https://sokomin.github.io/rss.xml"
         >
-    </head>
+    <link rel="stylesheet" href="archive-20261228/overview/table.css">
+</head>
     <body>
         
         <div class="mdl-layout mdl-js-layout mdl-layout--fixed-header">
@@ -202,28 +203,83 @@
                 <div class="main-background mdl-typography--text-center korea-content market-item-detail" data-first-view>
                     <main id="archive">
 <h1>2026年のアイテム相場検索</h1>
-<p>対象期間　2026年1月1日〜12月28日</p>
+<p>1月1日〜12月28日｜露店の記録は7月5日から</p>
 <form id="archiveForm">
-<label class="full">アイテム名・称号<input id="term" type="search" placeholder="例：蠍王の指輪"></label>
+<label class="full">アイテム名・称号<input id="term" type="search" placeholder="例：完全封印解放道具箱、炎の石"></label>
 <label>サーバー<select id="world"><option value="">すべて</option><option value="b">Bridgehead</option><option value="v">Valutish</option><option value="s">Strasserad</option></select></label>
 <button id="find">全期間を検索</button>
 </form>
-<div id="sources" hidden><button id="shops">露店明細</button><button id="shouts">月別の叫び</button></div>
+<div id="sources" hidden><button id="daily">日別概要</button><button id="shops">露店明細</button><button id="shouts">月別の叫び</button></div>
 <p id="notice" role="status"></p>
+<section id="trend" hidden></section>
 <div id="sales"></div>
 <nav id="turn" hidden><button id="newer">前の20件</button><button id="older">次の20件</button></nav>
-<section id="examples"><h2>主要アイテムの出品価格</h2>
-<p>7月5日〜12月28日、3サーバーで1個ずつ出品された品のうち、観測件数が多い上位3品の中央値です。</p>
-<button value="蠍王の指輪">蠍王の指輪<strong>95本</strong><small>観測 1,653件</small></button>
-<button value="ミニペットポーチ">ミニペットポーチ<strong>2,500本</strong><small>観測 685件</small></button>
-<button value="電鱗のリング">電鱗のリング<strong>150本</strong><small>観測 287件</small></button>
+<section id="materials">
+<h2>素材・消耗品の相場 上位50品</h2>
+<p>3鯖の露店観測件数順。各鯖の1個あたりの価格です。品名を選ぶと年間の価格推移を確認できます。</p>
+<table id="prices" aria-label="素材・消耗品の直近の露店価格">
+<thead><tr><th scope="col">品名・件数</th><th scope="col" abbr="Bridgehead">B鯖</th><th scope="col" abbr="Valutish">V鯖</th><th scope="col" abbr="Strasserad">S鯖</th></tr></thead>
+<tbody>
+<tr><th scope="row"><button type="button" value="完全封印解放道具箱">完全封印解放道具箱</button><small>5,079件</small></th><td>25本</td><td>164.5本</td><td>40本</td></tr>
+<tr><th scope="row"><button type="button" value="解放オプション変換器">解放オプション変換器</button><small>4,772件</small></th><td>70本</td><td>400本</td><td>82本</td></tr>
+<tr><th scope="row"><button type="button" value="灼熱の解放オプション変換器">灼熱の解放オプション変換器</button><small>4,191件</small></th><td>190本</td><td>600本</td><td>165本</td></tr>
+<tr><th scope="row"><button type="button" value="炎の石">炎の石</button><small>3,811件</small></th><td>6本</td><td>44本</td><td>8本</td></tr>
+<tr><th scope="row"><button type="button" value="特製封印解放道具箱・改">特製封印解放道具箱・改</button><small>3,662件</small></th><td>30本</td><td>188.8本</td><td>45本</td></tr>
+<tr><th scope="row"><button type="button" value="異次元ボックス[Trade]">異次元ボックス[Trade]</button><small>2,893件</small></th><td>45本</td><td>500本</td><td>105本</td></tr>
+<tr><th scope="row"><button type="button" value="混沌の魔法書">混沌の魔法書</button><small>2,891件</small></th><td>54本</td><td>242.9本</td><td>70本</td></tr>
+<tr><th scope="row"><button type="button" value="大型魔力インク瓶">大型魔力インク瓶</button><small>2,799件</small></th><td>90,000,000G</td><td>3本</td><td>90,000,000G</td></tr>
+<tr><th scope="row"><button type="button" value="神秘鏡ULT">神秘鏡ULT</button><small>2,694件</small></th><td>32本</td><td>270本</td><td>30本</td></tr>
+<tr><th scope="row"><button type="button" value="魔力インク">魔力インク</button><small>2,437件</small></th><td>1,501,502G</td><td>5,505,506G</td><td>1,501,502G</td></tr>
+<tr><th scope="row"><button type="button" value="上級魔力抽出機ULT">上級魔力抽出機ULT</button><small>2,302件</small></th><td>24本</td><td>120本</td><td>21本</td></tr>
+<tr><th scope="row"><button type="button" value="精鋭討伐チケットの欠片">精鋭討伐チケットの欠片</button><small>2,253件</small></th><td>25本</td><td>90本</td><td>30本</td></tr>
+<tr><th scope="row"><button type="button" value="ディスクロージャーノード">ディスクロージャーノード</button><small>2,070件</small></th><td>10本</td><td>70本</td><td>8本</td></tr>
+<tr><th scope="row"><button type="button" value="天上の鉄床">天上の鉄床</button><small>2,000件</small></th><td>200本</td><td>1,150本</td><td>300本</td></tr>
+<tr><th scope="row"><button type="button" value="レプリカ解放オプション変換器">レプリカ解放オプション変換器</button><small>1,716件</small></th><td>8本</td><td>37.8本</td><td>13本</td></tr>
+<tr><th scope="row"><button type="button" value="賢者の加護">賢者の加護</button><small>1,693件</small></th><td>400本</td><td>1,800本</td><td>440本</td></tr>
+<tr><th scope="row"><button type="button" value="解放オプション変換器・改">解放オプション変換器・改</button><small>1,669件</small></th><td>75本</td><td>380本</td><td>100本</td></tr>
+<tr><th scope="row"><button type="button" value="不思議な紺碧の壺">不思議な紺碧の壺</button><small>1,617件</small></th><td>3本</td><td>15本</td><td>2.5本</td></tr>
+<tr><th scope="row"><button type="button" value="1250ULT防具選択BOX">1250ULT防具選択BOX</button><small>1,569件</small></th><td>1,300本</td><td>4,500本</td><td>1,200本</td></tr>
+<tr><th scope="row"><button type="button" value="スペシャル製錬ガード">スペシャル製錬ガード</button><small>1,523件</small></th><td>700本</td><td>2,361本</td><td>700本</td></tr>
+<tr><th scope="row"><button type="button" value="レプリカ封印解放道具箱">レプリカ封印解放道具箱</button><small>1,470件</small></th><td>7本</td><td>60本</td><td>8.9本</td></tr>
+<tr><th scope="row"><button type="button" value="キャパシティーノード">キャパシティーノード</button><small>1,432件</small></th><td>5本</td><td>40本</td><td>4本</td></tr>
+<tr><th scope="row"><button type="button" value="結晶石">結晶石</button><small>1,405件</small></th><td>20,000,000G</td><td>2.1本</td><td>28,500,000G</td></tr>
+<tr><th scope="row"><button type="button" value="奇跡のふいご[S]">奇跡のふいご[S]</button><small>1,404件</small></th><td>30本</td><td>180本</td><td>20本</td></tr>
+<tr><th scope="row"><button type="button" value="ペパーミントフラワーの硝子ビン">ペパーミントフラワーの硝子ビン</button><small>1,378件</small></th><td>80,000,000G</td><td>10本</td><td>1本</td></tr>
+<tr><th scope="row"><button type="button" value="スロット集中錬成道具箱">スロット集中錬成道具箱</button><small>1,361件</small></th><td>5.2本</td><td>8.5本</td><td>75,000,000G</td></tr>
+<tr><th scope="row"><button type="button" value="エクセルノード">エクセルノード</button><small>1,176件</small></th><td>12本</td><td>60本</td><td>15本</td></tr>
+<tr><th scope="row"><button type="button" value="超越の書『領域展開』">超越の書『領域展開』</button><small>1,141件</small></th><td>147.5本</td><td>800本</td><td>160本</td></tr>
+<tr><th scope="row"><button type="button" value="インバーターノード">インバーターノード</button><small>1,075件</small></th><td>190本</td><td>989.5本</td><td>250本</td></tr>
+<tr><th scope="row"><button type="button" value="武器選択BOX[コラプテッド・フォース]">武器選択BOX[コラプテッド・フォース]</button><small>1,054件</small></th><td>300本</td><td>800本</td><td>200本</td></tr>
+<tr><th scope="row"><button type="button" value="超越の書『知識集中鍛錬』">超越の書『知識集中鍛錬』</button><small>1,000件</small></th><td>9.5本</td><td>60本</td><td>20本</td></tr>
+<tr><th scope="row"><button type="button" value="超越の書『魔力吸収』">超越の書『魔力吸収』</button><small>969件</small></th><td>140本</td><td>600本</td><td>150本</td></tr>
+<tr><th scope="row"><button type="button" value="鏡の魔法書[T]">鏡の魔法書[T]</button><small>962件</small></th><td>350本</td><td>1,500本</td><td>400本</td></tr>
+<tr><th scope="row"><button type="button" value="金色の再構成魔法書[T]">金色の再構成魔法書[T]</button><small>956件</small></th><td>3本</td><td>4.8本</td><td>4本</td></tr>
+<tr><th scope="row"><button type="button" value="密封された赤い異界の強化石">密封された赤い異界の強化石</button><small>870件</small></th><td>220本</td><td>999本</td><td>300本</td></tr>
+<tr><th scope="row"><button type="button" value="赤い光の刻印書DX">赤い光の刻印書DX</button><small>854件</small></th><td>45本</td><td>300本</td><td>60本</td></tr>
+<tr><th scope="row"><button type="button" value="超越の書『魔法強打』">超越の書『魔法強打』</button><small>823件</small></th><td>38本</td><td>300本</td><td>130本</td></tr>
+<tr><th scope="row"><button type="button" value="超越の書『視界展開』">超越の書『視界展開』</button><small>818件</small></th><td>40本</td><td>300本</td><td>70本</td></tr>
+<tr><th scope="row"><button type="button" value="宿命のOP魔法のお守り箱">宿命のOP魔法のお守り箱</button><small>807件</small></th><td>725本</td><td>3,333本</td><td>777本</td></tr>
+<tr><th scope="row"><button type="button" value="エニグマティックノード">エニグマティックノード</button><small>796件</small></th><td>30本</td><td>90本</td><td>21.1本</td></tr>
+<tr><th scope="row"><button type="button" value="向上した特製封印解放道具箱">向上した特製封印解放道具箱</button><small>796件</small></th><td>110本</td><td>555本</td><td>130本</td></tr>
+<tr><th scope="row"><button type="button" value="マイティーノード">マイティーノード</button><small>792件</small></th><td>11,111,111G</td><td>71,428,571G</td><td>60,000,000G</td></tr>
+<tr><th scope="row"><button type="button" value="魔法のボンド">魔法のボンド</button><small>789件</small></th><td>27.5本</td><td>300本</td><td>60本</td></tr>
+<tr><th scope="row"><button type="button" value="図案書『勇猛』">図案書『勇猛』</button><small>772件</small></th><td>250.5本</td><td>1,155.5本</td><td>200本</td></tr>
+<tr><th scope="row"><button type="button" value="黒き炎の欠片">黒き炎の欠片</button><small>767件</small></th><td>6,666,667G</td><td>96,666,667G</td><td>26,666,667G</td></tr>
+<tr><th scope="row"><button type="button" value="神秘の石">神秘の石</button><small>756件</small></th><td>5,505,506G</td><td>80,080,080G</td><td>5,691,057G</td></tr>
+<tr><th scope="row"><button type="button" value="密封された黒い異界の強化石">密封された黒い異界の強化石</button><small>739件</small></th><td>8本</td><td>66.7本</td><td>7本</td></tr>
+<tr><th scope="row"><button type="button" value="図案書『勇気』">図案書『勇気』</button><small>733件</small></th><td>301.5本</td><td>1,159本</td><td>274本</td></tr>
+<tr><th scope="row"><button type="button" value="図案書『怒り』">図案書『怒り』</button><small>731件</small></th><td>350本</td><td>950本</td><td>140本</td></tr>
+<tr><th scope="row"><button type="button" value="赤い光">赤い光</button><small>722件</small></th><td>4本</td><td>10本</td><td>5本</td></tr>
+</tbody></table>
+<p>最新日のデータをもとに相場を推計しています</p>
 </section>
 <h2>相場の見方</h2>
-<p>売り・買いの叫びは1月から月別に、露店の出品は7月5日から明細ごとに表示します。どちらも取引の成立価格とは限りません。</p>
-<p>品名は部分一致で検索します。同じ品でもオプションや製錬によって価格は変わります。複数日に観測した出品は日ごとに数えます。</p>
+<p>B鯖はBridgehead、V鯖はValutish、S鯖はStrasseradです。上位表は3鯖で観測した品から、装備品やオプション付きの品などを除いて集計しています。</p>
+<p>日別概要は露店の観測価格と件数です。重ね置きできる品は1個あたりの価格です。露店明細では個別の出品価格やオプションを確認できます。概要と明細には同じ出品が含まれるため、件数は合算しません。</p>
+<p>売り・買いの叫びは月別に表示します。露店も叫びも実際の取引成立価格とは限りません。</p>
 </main>
 <script src="archive-20261228/viewer.js"></script>
-<script src="archive-20261228/search.js"></script><footer class="android-footer mdl-mega-footer">
+<script src="archive-20261228/overview/search.js"></script><footer class="android-footer mdl-mega-footer">
                         <font color="red">当サイトで利用している画像及びデータは、L&K Co., Ltd.に帰属します。
                             <br>
                             許可無くご利用又は転用する事は出来ませんので、予めご了承下さい。
